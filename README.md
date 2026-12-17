@@ -22,4 +22,3 @@ This exists because nobody else makes launcher patches for the tablet build.
 - Settings reach the launcher through a small read-only `ContentProvider`, since Vector doesn't share prefs.
 - Build: run `./build.sh` (JDK 11+ and Android SDK build-tools 36, no Gradle). Output is `build/LauncherFlair.apk`.
 - Undo: disable the module in LSPosed or Vector, then restart the launcher.
-# HyperOS-Tablet-Launcher-Flair

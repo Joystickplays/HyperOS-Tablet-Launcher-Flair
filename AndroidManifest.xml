@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.flair.launcher" android:versionCode="1" android:versionName="1.0">
+    <application android:label="Launcher Flair" android:icon="@android:drawable/ic_menu_preferences">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="HyperOS tablet launcher only: dock slide-in on unlock, fly-in spring tuning, un-Lite animations" />
+        <meta-data android:name="xposedminversion" android:value="93" />
+        <!-- Read-only: lets the hooked launcher read the slider/toggle values. -->
+        <provider android:name=".PrefsProvider" android:authorities="dev.flair.launcher.prefs" android:exported="true" />
+        <activity android:name=".SettingsActivity" android:exported="true" android:label="Launcher Flair"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
